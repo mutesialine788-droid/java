@@ -1,9 +1,10 @@
 public class Main {
+    public static void main(String[] args) {
 
-    private int Roll number;
-    private String name;
-    private char Gender;
-public 
+        Student s1 = new Student("Grace", 23, "IT");
 
-
+        System.out.println(s1.getName());
+        System.out.println(s1.getAge());
+        System.out.println(s1.getCourse());
+    }
 }
