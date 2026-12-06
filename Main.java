@@ -5,19 +5,13 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
 
-        double total = 0;
-
         for (int i = 1; i <= 5; i++) {
-            System.out.print("Enter mark: ");
-            double mark = input.nextDouble();
+            for (int j = 1; j <= i; j++) {
+                System.out.print("*");
+            }
 
-            total += mark;
+            System.out.println();
         }
-
-        double average = total / 5;
-
-        System.out.println("Total: " + total);
-        System.out.println("Average: " + average);
 
         input.close();
     }
