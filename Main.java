@@ -5,13 +5,18 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
 
-        for (int i = 1; i <= 5; i++) {
-            for (int j = 1; j <= i; j++) {
-                System.out.print("*");
-            }
+        int number;
+        int sum = 0;
 
-            System.out.println();
-        }
+        do {
+            System.out.print("Enter number (0 to stop): ");
+            number = input.nextInt();
+
+            sum += number;
+
+        } while (number != 0);
+
+        System.out.println("Sum: " + sum);
 
         input.close();
     }
