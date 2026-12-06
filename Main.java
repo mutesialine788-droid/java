@@ -5,18 +5,35 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
 
-        int number;
-        int sum = 0;
+        int choice;
 
         do {
-            System.out.print("Enter number (0 to stop): ");
-            number = input.nextInt();
+            System.out.println("1. Add");
+            System.out.println("2. Subtract");
+            System.out.println("3. Multiply");
+            System.out.println("4. Exit");
 
-            sum += number;
+            System.out.print("Choose option: ");
+            choice = input.nextInt();
 
-        } while (number != 0);
+            if (choice >= 1 && choice <= 3) {
 
-        System.out.println("Sum: " + sum);
+                System.out.print("Enter first number: ");
+                int a = input.nextInt();
+
+                System.out.print("Enter second number: ");
+                int b = input.nextInt();
+
+                if (choice == 1) {
+                    System.out.println("Result: " + (a + b));
+                } else if (choice == 2) {
+                    System.out.println("Result: " + (a - b));
+                } else if (choice == 3) {
+                    System.out.println("Result: " + (a * b));
+                }
+            }
+
+        } while (choice != 4);
 
         input.close();
     }
