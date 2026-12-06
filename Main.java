@@ -1,10 +1,24 @@
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
 
-        Student s1 = new Student("Grace", 23, "IT");
+        Scanner input = new Scanner(System.in);
 
-        System.out.println(s1.getName());
-        System.out.println(s1.getAge());
-        System.out.println(s1.getCourse());
+        double total = 0;
+
+        for (int i = 1; i <= 5; i++) {
+            System.out.print("Enter mark: ");
+            double mark = input.nextDouble();
+
+            total += mark;
+        }
+
+        double average = total / 5;
+
+        System.out.println("Total: " + total);
+        System.out.println("Average: " + average);
+
+        input.close();
     }
 }
