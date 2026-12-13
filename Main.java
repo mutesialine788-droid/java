@@ -1,18 +1,22 @@
 
-class Student {
-    String name;
-    int age;
+class Rectangle {
+
+    double length;
+    double width;
+
+    double calculateArea() {
+        return length * width;
+    }
 }
 
 public class Main {
     public static void main(String[] args) {
 
-        Student student = new Student();
+        Rectangle rectangle = new Rectangle();
 
-        student.name = "Grace";
-        student.age = 23;
+        rectangle.length = 10;
+        rectangle.width = 5;
 
-        System.out.println("Name: " + student.name);
-        System.out.println("Age: " + student.age);
+        System.out.println("Area: " + rectangle.calculateArea());
     }
 }
