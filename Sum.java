@@ -1,12 +1,15 @@
 
 public class Sum {
     public static void main(String[] args) {
+
+        int[] numbers = {10, 20, 30, 40, 50};
+
         int sum = 0;
 
-        for (int i = 1; i <= 100; i++) {
-            sum = sum + i;
+        for (int number : numbers) {
+            sum = sum + number;
         }
 
-        System.out.println("Total = " + sum);
+        System.out.println("Sum = " + sum);
     }
 }

@@ -1,30 +1,18 @@
 
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
 
-        Scanner input = new Scanner(System.in);
+        int[] numbers = {15, 40, 10, 80, 25};
 
-        int secretNumber = 7;
-        int guess;
+        int largest = numbers[0];
 
-        do {
-            System.out.print("Guess the number: ");
-            guess = input.nextInt();
+        for (int number : numbers) {
 
-            if (guess > secretNumber) {
-                System.out.println("Too high!");
-            } 
-            else if (guess < secretNumber) {
-                System.out.println("Too low!");
-            } 
-            else {
-                System.out.println("Correct! You won.");
+            if (number > largest) {
+                largest = number;
             }
+        }
 
-        } while (guess != secretNumber);
-
-        input.close();
+        System.out.println("Largest value = " + largest);
     }
 }
