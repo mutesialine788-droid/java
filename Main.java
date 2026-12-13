@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class Main {
@@ -5,35 +6,24 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
 
-        int choice;
+        int secretNumber = 7;
+        int guess;
 
         do {
-            System.out.println("1. Add");
-            System.out.println("2. Subtract");
-            System.out.println("3. Multiply");
-            System.out.println("4. Exit");
+            System.out.print("Guess the number: ");
+            guess = input.nextInt();
 
-            System.out.print("Choose option: ");
-            choice = input.nextInt();
-
-            if (choice >= 1 && choice <= 3) {
-
-                System.out.print("Enter first number: ");
-                int a = input.nextInt();
-
-                System.out.print("Enter second number: ");
-                int b = input.nextInt();
-
-                if (choice == 1) {
-                    System.out.println("Result: " + (a + b));
-                } else if (choice == 2) {
-                    System.out.println("Result: " + (a - b));
-                } else if (choice == 3) {
-                    System.out.println("Result: " + (a * b));
-                }
+            if (guess > secretNumber) {
+                System.out.println("Too high!");
+            } 
+            else if (guess < secretNumber) {
+                System.out.println("Too low!");
+            } 
+            else {
+                System.out.println("Correct! You won.");
             }
 
-        } while (choice != 4);
+        } while (guess != secretNumber);
 
         input.close();
     }
