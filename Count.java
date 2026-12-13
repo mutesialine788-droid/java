@@ -1,18 +1,18 @@
-import java.util.Scanner;
 
-public class Count{
+public class Count {
     public static void main(String[] args) {
 
-        Scanner input = new Scanner(System.in);
+        int[] numbers = {20, 60, 75, 30, 90, 45};
 
-        System.out.print("Enter a positive number: ");
-        int number = input.nextInt();
+        int count = 0;
 
-        while (number >= 0) {
-            System.out.println(number);
-            number--;
+        for (int number : numbers) {
+
+            if (number > 50) {
+                count++;
+            }
         }
 
-        input.close();
+        System.out.println("Values greater than 50: " + count);
     }
 }

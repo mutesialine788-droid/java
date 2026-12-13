@@ -1,18 +1,18 @@
 
+class Student {
+    String name;
+    int age;
+}
+
 public class Main {
     public static void main(String[] args) {
 
-        int[] numbers = {15, 40, 10, 80, 25};
+        Student student = new Student();
 
-        int largest = numbers[0];
+        student.name = "Grace";
+        student.age = 23;
 
-        for (int number : numbers) {
-
-            if (number > largest) {
-                largest = number;
-            }
-        }
-
-        System.out.println("Largest value = " + largest);
+        System.out.println("Name: " + student.name);
+        System.out.println("Age: " + student.age);
     }
 }
