@@ -1,29 +1,38 @@
 
-class Book {
-    String title;
-    String author;
-    int pages;
+class Circle {
+    private double radius;
 
-    Book(String title, String author, int pages) {
-        this.title = title;
-        this.author = author;
-        this.pages = pages;
+    Circle(double radius) {
+        setRadius(radius);
     }
 
-    void display() {
-        System.out.println("Title: " + title);
-        System.out.println("Author: " + author);
-        System.out.println("Pages: " + pages);
+    public void setRadius(double radius) {
+        if (radius >= 0) {
+            this.radius = radius;
+        } else {
+            System.out.println("Invalid radius!");
+        }
+    }
+
+    public double getRadius() {
+        return radius;
+    }
+
+    public double calculateArea() {
+        return Math.PI * radius * radius;
     }
 }
 
 public class Main {
     public static void main(String[] args) {
 
-        Book book1 = new Book("Java Basics", "John", 150);
-        Book book2 = new Book("Python", "Mary", 200);
+        Circle circle1 = new Circle(5);
+        Circle circle2 = new Circle(7);
 
-        book1.display();
-        book2.display();
+        System.out.println("Radius: " + circle1.getRadius());
+        System.out.println("Area: " + circle1.calculateArea());
+
+        System.out.println("Radius: " + circle2.getRadius());
+        System.out.println("Area: " + circle2.calculateArea());
     }
 }
